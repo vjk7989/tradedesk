@@ -17,9 +17,9 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "1.14.0",
-    "@google/genai": "3.6.1",
+    "@anthropic-ai/sdk": "1.18.0",
+    "@google/genai": "3.7.0",
     "@modelcontextprotocol/sdk": "1.32.2",
-    "openai": "7.65.0"
+    "openai": "7.71.0"
   }
 }
